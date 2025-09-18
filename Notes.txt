@@ -1,0 +1,21 @@
+Forms:
+
+admission form 
+signup form 
+
+user se data collect kr rhe hote hn form k ander
+
+input numbers only for numbers
+input type text all characters
+input type password 
+date
+checkbox
+radio 
+
+name attribute 
+
+select tag in form 
+
+make options in select 
+
+text area for comments
